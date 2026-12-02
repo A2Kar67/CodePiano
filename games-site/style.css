@@ -1,0 +1,83 @@
+/* ===== ВНЕШНИЙ CSS-файл =====
+   Он подключён в index.html через <link rel="stylesheet" href="style.css">
+   Плюс внешнего CSS: один файл можно подключить сразу к многим страницам. */
+
+/* body — вся страница */
+body {
+    font-family: Arial, sans-serif; /* шрифт */
+    background-color: #eceff1;      /* светло-серый фон страницы */
+    margin: 0;                      /* убираем стандартный отступ браузера снаружи */
+    padding: 0;                     /* и внутри */
+}
+
+/* ХЕДЕР — шапка сайта */
+header {
+    background-color: #1a237e; /* цвет фона заголовка (тёмно-синий) */
+    color: white;              /* цвет текста */
+    text-align: center;        /* текст по центру */
+    padding: 20px;             /* PADDING — отступ ВНУТРИ блока (от края до текста) */
+}
+
+/* MAIN — основной контент */
+main {
+    background-color: white;
+    width: 80%;           /* ширина блока — 80% от экрана */
+    margin: 20px auto;    /* MARGIN — отступ СНАРУЖИ блока. auto слева и справа = блок по центру */
+    padding: 20px 30px;   /* 20px сверху/снизу, 30px слева/справа */
+    border-radius: 10px;  /* скруглённые углы */
+}
+
+/* Каждый раздел */
+section {
+    margin-bottom: 30px; /* расстояние между разделами */
+}
+
+/* Абзац с рамкой (класс intro) */
+.intro {
+    border: 3px solid #ffb300; /* рамка: толщина 3px, сплошная, жёлтого цвета */
+    padding: 15px;             /* отступ текста от рамки */
+    background-color: #fff8e1;
+}
+
+/* Картинка справа от текста */
+.right {
+    float: right;       /* прижать картинку вправо, текст обтекает её слева */
+    margin-left: 20px;  /* отступ слева, чтобы текст не прилипал к картинке */
+    border: 2px solid #1a237e;
+}
+
+/* Отмена обтекания */
+.clear {
+    clear: both;
+}
+
+/* Первая строка таблицы — выделена */
+.first-row {
+    background-color: #1a237e;
+    color: white;
+}
+
+/* Ссылки */
+a {
+    color: #d84315;
+    font-weight: bold;
+}
+
+/* Когда наводишь мышку на ссылку — :hover */
+a:hover {
+    color: #1a237e;
+}
+
+/* ФУТЕР — подвал сайта */
+footer {
+    background-color: #263238; /* тёмный фон */
+    color: white;
+    text-align: center;
+    padding: 15px;      /* отступ внутри */
+    margin-top: 20px;   /* отступ сверху от основного контента */
+}
+
+/* Ссылки в футере сделаем жёлтыми */
+footer a {
+    color: #ffb300;
+}
